@@ -22,4 +22,10 @@ pip3 install -r requirements.txt
 python3 oass.py -u [TARGET]
 ```
 
+## Support
+
+If this project is useful to you, a ⭐ on GitHub helps a lot, and you can also buy me a coffee.
+
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-javierolmedo-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/javierolmedo)
+
 > *Made with ❤️ in Spain*
